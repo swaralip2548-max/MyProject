@@ -1,0 +1,2 @@
+# MyProject
+bsc  data science
